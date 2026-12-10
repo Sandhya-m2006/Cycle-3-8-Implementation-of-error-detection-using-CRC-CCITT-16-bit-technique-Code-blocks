@@ -18,8 +18,7 @@ To write a program for error detection using the Cyclic Redundancy Check (CRC-16
 6. The output polynomial is obtained through this technique.
 
 ## 💻 PROGRAM
-
-```c
+```
 #include<stdio.h>
 #include<string.h>
 #define Nstrlen(g)
@@ -71,14 +70,13 @@ void main() {
         printf("Error detected");
     else
         printf("No error detected");
-
-
-
 }
-
+```
 ## 💻 OUTPUT
+<img width="745" height="526" alt="image" src="https://github.com/user-attachments/assets/b6925ea0-c5a0-4540-bc26-973e58139c5d" />
 
-<img width="724" height="331" alt="image" src="https://github.com/user-attachments/assets/1f5d9e2b-ad28-4b27-8d96-a50fc26f9752" />
+## RESULT
+Thus the error detection using CRC-CCITT[16 bit] technique is implemented and the output is obtained and verified successfully.
 
 
 
